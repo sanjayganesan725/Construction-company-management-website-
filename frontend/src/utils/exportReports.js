@@ -3,7 +3,7 @@ import autoTable from 'jspdf-autotable';
 import * as XLSX from 'xlsx';
 import { formatDate } from './format';
 
-export function exportToPDF({ title, companyName = 'Construction Pro Manager', columns, rows, summaryLines = [] }) {
+export function exportToPDF({ title, companyName = 'SSS Construction', columns, rows, summaryLines = [] }) {
   const doc = new jsPDF({ orientation: columns.length > 6 ? 'landscape' : 'portrait' });
 
   doc.setFillColor(15, 23, 42); // Navy 900

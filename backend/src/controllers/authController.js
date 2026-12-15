@@ -40,7 +40,7 @@ async function setupAdmin(req, res, next) {
 
     const existingSettings = await Settings.findOne();
     if (!existingSettings) {
-      await Settings.create({ companyName: companyName || 'Construction Pro Manager' });
+      await Settings.create({ companyName: companyName || 'SSS Construction' });
     }
 
     const token = signToken(user);

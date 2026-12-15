@@ -8,7 +8,7 @@ LABOUR_CATEGORIES.forEach((cat) => {
 
 const settingsSchema = new mongoose.Schema(
   {
-    companyName: { type: String, default: 'Construction Pro Manager', trim: true },
+    companyName: { type: String, default: 'SSS Construction', trim: true },
     logoFileId: { type: mongoose.Schema.Types.ObjectId, default: null },
     address: { type: String, default: '', trim: true },
     gstNumber: { type: String, default: '', trim: true },

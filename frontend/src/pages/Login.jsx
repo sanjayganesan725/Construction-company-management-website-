@@ -11,7 +11,7 @@ export default function Login() {
     name: '',
     email: '',
     password: '',
-    companyName: 'Construction Pro Manager',
+    companyName: 'SSS Construction',
   });
   const [error, setError] = useState('');
   const [submitting, setSubmitting] = useState(false);
@@ -60,7 +60,7 @@ export default function Login() {
           <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-xl bg-accent-500 text-white shadow-lg">
             {needsSetup ? <ShieldCheck className="h-6 w-6" /> : <HardHat className="h-6 w-6" />}
           </div>
-          <h1 className="text-2xl font-bold text-navy-900">Construction Pro Manager</h1>
+          <h1 className="text-2xl font-bold text-navy-900">SSS Construction</h1>
           <p className="mt-1 text-sm text-slate-500">
             {needsSetup
               ? 'First-Run Setup: Create your Admin account'

@@ -31,7 +31,7 @@ const navItems = [
 
 export default function Sidebar({ open, onClose }) {
   const { settings, user } = useAuth();
-  const companyName = settings?.companyName || 'Construction Pro';
+  const companyName = settings?.companyName || 'SSS Construction';
 
   return (
     <>
