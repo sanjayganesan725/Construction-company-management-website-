@@ -25,22 +25,22 @@ export default function Layout() {
   const pageTitle = titles[location.pathname] || 'Construction Pro Manager';
 
   return (
-    <div className="flex min-h-screen bg-slate-50">
+    <div className="flex min-h-screen overflow-x-hidden bg-slate-50">
       <Sidebar open={sidebarOpen} onClose={() => setSidebarOpen(false)} />
 
-      <div className="flex min-w-0 flex-1 flex-col">
-        <header className="sticky top-0 z-30 flex h-16 items-center justify-between border-b border-slate-200 bg-white px-4 sm:px-6">
-          <div className="flex items-center gap-3">
+      <div className="flex min-w-0 flex-1 flex-col overflow-x-hidden">
+        <header className="sticky top-0 z-30 flex h-16 items-center justify-between gap-2 border-b border-slate-200 bg-white px-4 sm:px-6">
+          <div className="flex min-w-0 flex-1 items-center gap-3">
             <button
               onClick={() => setSidebarOpen(true)}
-              className="rounded-lg border border-slate-200 p-2 text-slate-700 hover:bg-slate-100 lg:hidden"
+              className="shrink-0 rounded-lg border border-slate-200 p-2 text-slate-700 hover:bg-slate-100 lg:hidden"
             >
               <Menu className="h-5 w-5" />
             </button>
-            <h1 className="truncate text-lg font-bold text-navy-900 sm:text-xl">{pageTitle}</h1>
+            <h1 className="truncate text-base font-bold text-navy-900 sm:text-xl">{pageTitle}</h1>
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex shrink-0 items-center gap-3">
             <span className="hidden rounded-full bg-navy-900/5 px-3 py-1 text-xs font-semibold capitalize text-navy-900 sm:inline-block">
               {user?.role}
             </span>
@@ -54,8 +54,8 @@ export default function Layout() {
           </div>
         </header>
 
-        <main className="flex-1 p-4 sm:p-6">
-          <div className="mx-auto max-w-7xl">
+        <main className="min-w-0 flex-1 p-4 sm:p-6">
+          <div className="mx-auto max-w-7xl min-w-0">
             <Outlet />
           </div>
         </main>
